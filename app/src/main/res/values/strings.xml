@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">sorteieOsNumerosDef</string>
+    <string name="numero_inicial">0</string>
+    <string name="sortear">SORTÉAR NÚMERO</string>
+</resources>
